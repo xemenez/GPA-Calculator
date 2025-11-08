@@ -1,0 +1,14 @@
+package GPAcalculator;
+
+public class GPAmain {
+
+	public static void main(String[] args) {
+		double gpa;
+		double avgPercent;
+		GPAcourse math = new GPAcourse("math", 4.0, 3, 89);
+		GPAcourse english = new GPAcourse("english", 3.0, 3, 73);
+		gpa = (math.getGrade() * math.getCredit() +  english.getGrade() * math.getCredit()) / (math.getCredit() + english.getCredit());
+		System.out.println(gpa);
+	}
+
+}
